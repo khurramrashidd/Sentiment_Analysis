@@ -1,5 +1,8 @@
 ## 📊 Covid-19 Vaccination Tweet Sentiment Analysis (Flask App)
 
+**Live demo:** https://sentiment-analysis-sfex.onrender.com (free Render plan, so the first load can take about a minute)
+
+
 A web-based sentiment analysis tool for Covid-19 vaccination-related tweets. Built with **Flask**, uses **NLP**, **Machine Learning**, and **Gemini AI** for real-time sentiment prediction.
 
 > 🔬 Dataset Source: [Kaggle - Vaccination Tweets CSV](https://www.kaggle.com/datasets/abdeltawabali/vaccination-tweets-csv)
