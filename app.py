@@ -34,7 +34,7 @@ stop_words = set(stopwords.words('english'))
 stemmer = PorterStemmer()
 
 # Configure Gemini AI
-genai.configure(api_key="AIzaSyD7yvvskWyuzMypw9AyaGQ1BF54yNjIgl4")
+genai.configure(api_key=os.environ.get("GEMINI_API_KEY", "YOUR_GEMINI_API_KEY"))
 
 # Load and process data
 df = pd.read_csv('vaccination_tweets.csv')
